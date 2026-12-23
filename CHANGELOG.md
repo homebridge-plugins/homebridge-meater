@@ -10,6 +10,7 @@ All notable changes to this project will be documented in this file. This projec
 - fix(build): list the node.js types in tsconfig, a dependency stopped loading them
 - fix: say the login failed when the email or password is wrong
 - fix: keep the meater login token out of the debug log
+- docs: say temperatures need cook refresh, and probes only use homekit
 
 ## v2.2.4 (2026-11-14)
 

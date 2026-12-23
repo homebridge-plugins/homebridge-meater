@@ -37,7 +37,8 @@ Homebridge plugin to integrate MEATER smart meat thermometers into HomeKit
 
 ### Features
 
-- **Matter** support is available when running Homebridge v2.0+ with Matter enabled - the plugin chooses Matter or HAP automatically at runtime and falls back to HAP when Matter is unavailable.
+- Turn on the **Cook Refresh** switch when you start cooking. Temperatures only update while it is on. It is off to begin with, and turns itself off if MEATER cannot find the probe.
+- Probes are always shown through HomeKit (HAP). There are no Matter accessories yet.
 
 ### Help/About
 
