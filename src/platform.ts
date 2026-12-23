@@ -164,9 +164,9 @@ export class MeaterPlatform implements DynamicPlatformPlugin {
         })
         this.debugLog(`statusCode: ${statusCode}`)
         const login: any = body
-        this.debugLog(`Login: ${JSON.stringify(login)}`)
-        // Presence only - a logged token is a working credential to anyone who
-        // reads a shared log
+        // Without `data`, which holds the token - a logged token is a working
+        // credential to anyone who reads a shared log, so only its presence is logged
+        this.debugLog(`Login: ${JSON.stringify({ ...login, data: undefined })}`)
         this.debugLog(`Login Token: ${login.data?.token ? 'received' : 'missing'}`)
         this.debugLog(`statusCode: ${statusCode} & devicesAPI StatusCode: ${login.statusCode}`)
         if (statusCode === 200 && login.statusCode === 200) {
