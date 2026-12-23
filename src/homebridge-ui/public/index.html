@@ -141,7 +141,7 @@
   <li>To use this plugin, you will need to already have:</li>
   <ul>
     <li><a href="https://nodejs.org" target="_blank">Node</a>: latest version of <code>v22</code>, <code>v24</code> or <code>v26</code> - any other major version is not supported.</li>
-    <li><a href="https://homebridge.io" target="_blank">Homebridge</a>: <code>v2</code> - refer to link for more information and installation instructions.</li>
+    <li><a href="https://homebridge.io" target="_blank">Homebridge</a>: <code>v1.11.4</code> or later, or <code>v2</code> - refer to link for more information and installation instructions.</li>
   </ul>
 </ul>
   <h5>Setup</h5>
@@ -153,7 +153,8 @@
 </ul>
   <h5>Features</h5>
 <ul>
-  <li><strong>Matter</strong> support is available when running Homebridge v2.0+ with Matter enabled - the plugin chooses Matter or HAP automatically at runtime and falls back to HAP when Matter is unavailable.</li>
+  <li>Turn on the <strong>Cook Refresh</strong> switch when you start cooking. Temperatures only update while it is on. It is off to begin with, and turns itself off if MEATER cannot find the probe.</li>
+  <li>Probes are always shown through HomeKit (HAP). There are no Matter accessories yet.</li>
 </ul>
   <h5>Help/About</h5>
 <ul>
