@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file. This projec
 
 - chore(deps): dependency updates
 - fix(build): list the node.js types in tsconfig, a dependency stopped loading them
+- fix: say the login failed when the email or password is wrong
 
 ## v2.2.4 (2026-11-14)
 
