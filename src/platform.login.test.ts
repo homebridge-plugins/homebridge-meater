@@ -78,4 +78,40 @@ describe('logging in to meater cloud', () => {
       { id: 'abcd1234' },
     ])
   })
+  it.each(['debug', 'debugMode'])('never logs the token with logging set to %s', async (logging) => {
+    const { host } = makeHost([
+      {
+        statusCode: 200,
+        body: {
+          status: 'OK',
+          statusCode: 200,
+          data: { token: 'test-token', userId: 'test-user' },
+        },
+      },
+      {
+        statusCode: 200,
+        body: {
+          statusCode: 200,
+          data: { devices: [] },
+        },
+      },
+    ])
+    host.platformLogging = logging
+
+    await host.discoverDevices()
+
+    const lines = [
+      host.log.info,
+      host.log.warn,
+      host.log.error,
+      host.log.debug,
+    ]
+      .flatMap(level => vi.mocked(level).mock.calls.map((call: any[]) => call.join(' ')))
+      .join('\n')
+    expect(lines).not.toContain('test-token')
+    expect(lines).not.toContain('test-user')
+    // Still enough to see what the login answered
+    expect(lines).toContain('Login: {"status":"OK","statusCode":200}')
+    expect(lines).toContain('Login Token: received')
+  })
 })
