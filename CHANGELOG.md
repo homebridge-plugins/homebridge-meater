@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. This project uses [Semantic Versioning](https://semver.org/).
 
+## v2.2.6 (Pending Release)
+
+### Changed
+
+- docs: use the new certified by homebridge badge in the readme
+
 ## v2.2.5 (2026-12-27)
 
 ### Changed
