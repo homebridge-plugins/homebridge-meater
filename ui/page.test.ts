@@ -42,7 +42,7 @@ describe('the settings page', () => {
     await click('My Devices')
     expect(text()).toContain('Device IDprobe1')
     expect(text()).toContain('Firmware Version2.2.5')
-    expect(text()).toContain('External Accessories Will Not Display Here.')
+    expect(text()).toContain('Devices that you add to the Home app one by one (external accessories) are not listed here.')
   })
 })
 
@@ -51,7 +51,7 @@ describe('the devices in the settings', () => {
     const { choose, click, host } = await open()
     await click('My Devices')
     await choose('Device', 'Right Probe')
-    await click('Hide this device from HomeKit')
+    await click('Hide this device from Apple Home')
     expect(host.save()[0].options).toEqual({
       refreshRate: 60,
       devices: [
