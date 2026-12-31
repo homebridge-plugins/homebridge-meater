@@ -11,6 +11,7 @@ All notable changes to this project will be documented in this file. This projec
 - fix(ui): show the same logo on the settings page as in the readme
 - chore(github): let Dependabot check for updates once a month, with small updates together
 - feat(ui): use the shared settings page of the homebridge plugins
+- chore: remove ts-node, nodemon and typedoc, which nothing uses
 
 ## v2.2.5 (2026-12-27)
 

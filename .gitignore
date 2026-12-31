@@ -13,3 +13,4 @@ persist/
 .DS_Store
 docs
 /test/hbConfig
+coverage
