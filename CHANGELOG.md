@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file. This project uses [Semantic Versioning](https://semver.org/).
 
-## v2.2.6 (Pending Release)
+## v2.3.0 (Pending Release)
 
 ### Changed
 
@@ -10,6 +10,7 @@ All notable changes to this project will be documented in this file. This projec
 - chore(deps): update the antfu eslint config to v11
 - fix(ui): show the same logo on the settings page as in the readme
 - chore(github): let Dependabot check for updates once a month, with small updates together
+- feat(ui): use the shared settings page of the homebridge plugins
 
 ## v2.2.5 (2026-12-27)
 
