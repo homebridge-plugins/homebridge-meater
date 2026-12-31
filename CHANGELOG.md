@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file. This projec
 
 - docs: use the new certified by homebridge badge in the readme
 - chore(deps): update the antfu eslint config to v11
+- fix(ui): show the same logo on the settings page as in the readme
 
 ## v2.2.5 (2026-12-27)
 
